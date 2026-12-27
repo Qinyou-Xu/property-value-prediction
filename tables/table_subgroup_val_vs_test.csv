@@ -1,0 +1,73 @@
+variable,group,rows_val,rows_test,actual_over_pred_val,actual_over_pred_test,flagged_val,flagged_test,material_test,both_flagged_same_direction,both_material_same_direction,share_sq_err_test
+Building class,2,1803,871,0.9889,0.9838,True,True,True,True,True,0.0007
+Building class,3,2405,1208,0.9994,1.0035,False,False,False,False,False,0.0008
+Building class,4,53133,25738,0.9989,0.9988,True,False,False,False,False,0.0113
+Building class,5,1983,991,0.9947,0.9903,False,True,False,False,False,0.0008
+Building class,6,262,127,1.0121,1.0105,False,False,False,False,False,0.0012
+Building class,7,873,434,1.0045,1.0024,False,False,False,False,False,0.0023
+Building class,8,2907,1296,0.9889,0.987,True,True,True,True,True,0.0037
+Building class,9,2291,1050,0.9992,1.0012,False,False,False,False,False,0.0041
+Building class,10,2388,1127,0.998,0.9964,False,False,False,False,False,0.0225
+Building class,11,1186,532,1.0014,1.0016,False,False,False,False,False,0.0002
+Building class,12,5804,2846,1.0,0.9983,False,False,False,False,False,0.0009
+Building class,13,28566,13923,0.9992,0.9989,False,False,False,False,False,0.0051
+Building class,14,102420,49368,0.9983,0.998,True,True,False,True,False,0.0068
+Building class,15,20275,9988,0.9971,0.9955,True,True,False,True,False,0.0159
+Building class,16,64802,31653,0.9981,0.9983,True,True,False,True,False,0.0063
+Building class,18,56652,27303,0.9999,0.9996,False,False,False,False,False,0.0268
+Building class,21,35160,17022,1.0037,1.0029,True,True,False,True,False,0.0454
+Building class,23,9237,4438,0.9985,0.9986,False,False,False,False,False,0.073
+Building class,24,5383,2515,0.999,0.9993,False,False,False,False,False,0.1697
+Building class,25,661,333,0.9827,0.9606,True,True,True,True,True,0.0594
+Building class,26,884,432,0.9971,0.9865,False,False,False,False,False,0.5406
+Building class,31,815,379,0.9971,0.9997,False,False,False,False,False,0.0024
+Lot size,< 5K sq ft,31588,15218,0.9993,0.9989,False,False,False,False,False,0.0109
+Lot size,5-10K,228324,110290,0.9999,0.9998,False,False,False,False,False,0.0669
+Lot size,10-20K,80894,39145,0.9991,0.9992,False,False,False,False,False,0.1508
+Lot size,20K sq ft - 1 acre,12608,6132,0.996,0.9954,False,False,False,False,False,0.1705
+Lot size,1-5 acres,8666,4312,0.986,0.9809,True,True,True,True,True,0.2456
+Lot size,> 5 acres,4960,2451,1.0136,0.9547,False,False,False,False,False,0.3441
+Lot size,no lot size,32960,16090,1.0019,1.0008,True,False,False,False,False,0.0112
+Year built,before 1940,20051,9581,1.0001,0.9901,False,True,False,False,False,0.2722
+Year built,1940-59,91693,44489,0.9982,0.9966,False,True,False,False,False,0.0937
+Year built,1960-79,116014,55898,1.0006,0.9999,False,False,False,False,False,0.0775
+Year built,1980-99,91158,44181,0.9989,0.9988,False,False,False,False,False,0.214
+Year built,2000-09,44397,21624,0.9984,0.9965,False,True,False,False,False,0.1595
+Year built,2010 or later,36683,17864,0.998,1.0002,False,False,False,False,False,0.1832
+City (top 12 by error),(other cities),80344,38938,0.9964,0.9957,True,True,False,True,False,0.0106
+City (top 12 by error),042e5874,6071,2994,0.9996,0.996,False,True,False,False,False,0.0025
+City (top 12 by error),06cf79bc,4287,1992,0.9973,0.9941,False,False,False,False,False,0.1423
+City (top 12 by error),1ee403b5,1814,929,1.0031,1.003,False,False,False,False,False,0.0027
+City (top 12 by error),32c66fed,1991,949,1.0029,1.0039,False,False,False,False,False,0.2402
+City (top 12 by error),3db8b57e,7950,3797,0.9998,1.0006,False,False,False,False,False,0.0034
+City (top 12 by error),45d55c61,42775,20821,1.0008,1.0006,True,False,False,False,False,0.0047
+City (top 12 by error),5c56e7e5,20851,10189,1.0002,0.9989,False,False,False,False,False,0.0027
+City (top 12 by error),7280db51,168803,81229,0.9991,0.9977,False,True,False,False,False,0.5703
+City (top 12 by error),894c35cd,28799,14067,1.0007,0.9995,False,False,False,False,False,0.011
+City (top 12 by error),944109fd,13877,6958,0.9985,1.0008,True,False,False,False,False,0.0035
+City (top 12 by error),b2df96ce,10169,4883,0.9955,0.9936,True,True,False,True,False,0.0041
+City (top 12 by error),cb8ec35e,12269,5892,1.0002,0.999,False,False,False,False,False,0.0019
+Amenity,SPRINKLER_SYS = yes,87748,42454,0.9997,0.9976,False,True,False,False,False,0.788
+Amenity,SPRINKLER_SYS = no,312252,151184,0.9986,0.9983,True,True,False,True,False,0.212
+Amenity,DECK = yes,16879,8249,0.9983,0.992,False,True,False,False,False,0.4339
+Amenity,DECK = no,383121,185389,0.9991,0.9986,True,True,False,True,False,0.5661
+Amenity,SPA = yes,7489,3637,0.9989,0.9844,False,True,True,False,False,0.372
+Amenity,SPA = no,392511,190001,0.9991,0.9987,True,True,False,True,False,0.628
+Amenity,POOL = yes,42753,20502,0.9997,0.9955,False,True,False,False,False,0.7193
+Amenity,POOL = no,357247,173136,0.9988,0.9989,True,True,False,True,False,0.2807
+Amenity,SAUNA = no,399628,193453,0.9992,0.9981,True,True,False,True,False,0.9328
+Accessory buildings (count),0,43595,21339,0.998,0.9965,True,True,False,True,False,0.0108
+Accessory buildings (count),1,244504,118524,0.9991,0.9996,True,False,False,False,False,0.138
+Accessory buildings (count),2,81875,39350,0.9996,0.9997,False,False,False,False,False,0.1232
+Accessory buildings (count),3 or more,30026,14425,0.9985,0.9916,False,True,False,False,False,0.728
+Lot size unit,lot in acres (converted),7277,3629,0.9909,0.9786,False,True,True,False,False,0.489
+Lot size unit,lot in sq ft,359763,173919,0.9992,0.9989,True,True,False,True,False,0.4998
+Lot size unit,no lot size,32960,16090,1.0019,1.0008,True,False,False,False,False,0.0112
+Condition rating,AVERAGE,104305,50640,0.9986,0.9971,False,True,False,False,False,0.0638
+Condition rating,EXCELLENT,26187,12529,1.0013,1.0007,False,False,False,False,False,0.2889
+Condition rating,FAIR,17701,8646,0.9951,0.9947,True,True,False,True,False,0.0273
+Condition rating,GOOD,155291,75056,0.9987,0.9985,True,True,False,True,False,0.1398
+Condition rating,MANUALLY ENTER DEPRECIATION,1864,880,0.9813,1.0106,True,False,False,False,False,0.0151
+Condition rating,POOR,2320,1061,0.9952,0.986,False,False,False,False,False,0.0041
+Condition rating,VERY GOOD,91409,44404,1.0,0.9976,False,True,False,False,False,0.4062
+Main square feet recorded,main SF > 0,399982,193628,0.999,0.998,True,True,False,True,False,1.0

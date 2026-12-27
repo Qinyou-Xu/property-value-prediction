@@ -1,0 +1,3 @@
+submission,test_rows,validation_combined_rmse,test_rmse,test_ci_lo,test_ci_hi,test_over_validation
+sub_v9_cut7_raw10,193638,101227,100954,85432,118607,0.997
+sub_v9_cut10_raw10,193638,102958,101279,86608,117413,0.984

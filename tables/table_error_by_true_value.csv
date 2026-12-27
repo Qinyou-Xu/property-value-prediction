@@ -1,0 +1,6 @@
+variable,group,rows,share_rows,mean_y,actual_over_pred,ci_lo,ci_hi,rmse,share_sq_err,flagged,material
+By TRUE value,bottom 50%,200013,0.5,236870.3592,0.9872,0.9868,0.9875,19165.6579,0.0179,True,True
+By TRUE value,50-90%,159987,0.4,450535.0102,1.0005,1.0002,1.0009,33536.8789,0.0439,True,False
+By TRUE value,90-99%,36000,0.09,1288196.3867,1.004,1.003,1.0051,133111.5407,0.1556,True,False
+By TRUE value,99-99.9%,3600,0.009,4144236.8222,1.0059,1.0022,1.0097,471254.5788,0.1951,True,False
+By TRUE value,top 0.1%,400,0.001,12028241.375,1.0271,1.0066,1.0477,2453546.5598,0.5875,True,True

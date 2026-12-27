@@ -1,0 +1,3 @@
+submission,ratio_models,validation_combined_rmse,public_lb_rmse,private_lb_rmse,public_over_validation,private_over_validation
+sub_final_cut7_raw10,7,101227,104048.38,97783.03,1.028,0.966
+sub_final_cut10_raw10,10,102958,103567.92,98953.3,1.006,0.961

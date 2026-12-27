@@ -1,0 +1,16 @@
+order,submission,public_lb_rmse,improvement_vs_previous_best_%
+1,Constant mean baseline,666870.95,
+2,Linear on square feet,443112.2,33.6
+3,"LightGBM, raw target",163173.42,63.2
+4,+ neighbourhood target encoding,150499.71,7.8
+5,Stacking (NNLS weights),130452.92,13.3
+6,"Equal-weight average, 6 models",117110.58,10.2
+7,"Equal-weight average, 10 models",111051.89,5.2
+8,Greedy ensemble + specialized model,122801.72,-0.0
+9,"Equal-weight, 11 qualified ratio models",121661.81,-0.0
+10,11 qualified + specialized model,123034.8,-0.0
+11,v8: ratio models + 20% raw,110759.21,0.3
+12,v8: ratio models + 30% raw,108945.06,1.6
+13,"v9: land-area fix, 10 models + 10% raw",103567.92,4.9
+14,"v9: land-area fix, 7 models + 10% raw",104048.38,-0.0
+15,"v10: 50/50 mix with full-data refit, 7 models + 10% raw",105061.57,-0.0

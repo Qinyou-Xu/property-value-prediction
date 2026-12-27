@@ -1,0 +1,16 @@
+exp_id,date,model,features,val_rmse,public_lb_rmse,best_public_so_far,change_vs_best_so_far,improved_public_best,submission_file,notes
+E001,2026-11-27 03:48,均值基线,无,652294,666871.0,666871.0,,True,sub_E001_mean.csv,确认提交格式
+E002,2026-11-27 03:48,线性回归,TOT_MAIN_SF,430879,443112.0,443112.0,-223759.0,True,sub_E002_sqft_linear.csv,老师的 realtor 基线
+E004,2026-11-29 05:37,LightGBM（raw）,全部原始特征 + 附属建筑汇总 + 标记列/派生特征（见 make_features）,136927,163173.0,163173.0,-279939.0,True,sub_lgbm_raw.csv,"留出集 RMSE；CV RMSE=173,391"
+E010,2026-11-29 21:08,LightGBM 预测 Y + 地段价格编码（嵌套OOF） ,02 的特征+ TE/CNT/EST 地段编码,117920,150500.0,150500.0,-12674.0,True,sub_raw_te.csv,"留出集 RMSE；CV RMSE=159,656"
+E018,2026-11-29 23:43,stacking（nnls，6 个模型）,见各自模型,189650,130453.0,130453.0,-20047.0,True,sub_stack_nnls.csv,"权重={'raw (02)': 0.034, 'ratio_w2': 0.236, 'raw_te': 0.052, 'ratio_w2_te': 0.218, 'ratio_w1_te': 0.461, 'ratio_w2_cap_te': 0.0}；嵌套CV=124,835；合并=132,748；提交的可能是 03 会话生成的 4 模型版，未能确认；提交的可能是 03 会话生成的 4 模型版，未能确认"
+E019,2026-11-30 01:53,等权平均（6 个模型）,见各自模型,124712,117111.0,117111.0,-13342.0,True,sub_mean_all.csv,"合并 RMSE 130,128；CV 130,716"
+E030,2026-11-30 16:04,贪心集成 + 类型23–26 专门模型（A 小LightGBM，w=0.40）,见各自模型,134798,122802.0,117111.0,5691.0,False,sub_v5b_ens_patch.csv,"CV=119,970；合并=121,534"
+E031,2026-12-01 05:00,等权平均（10 个模型）,,112303,111052.0,111052.0,-6059.0,True,sub_v5b_mean10.csv,"CV=124,406；合并=123,249"
+E035,2026-12-01 20:29,贪心集成 + 类型23–26 专门模型（A 小LightGBM，w=0.05）,见各自模型,122659,122802.0,111052.0,11750.0,False,sub_v5b_ens_patch.csv,"CV=117,801；合并=118,296"
+E037,2026-12-01 20:39,等权平均（合格成员 11 个：CV≤130K 且最大单行占比≤13%）,,110960,121662.0,111052.0,10610.0,False,sub_v6_qual.csv,"CV=119,682；合并=118,838"
+E038,2026-12-01 20:39,合格成员等权 + 专门模型 A（w=0.3）,,113638,123035.0,111052.0,11983.0,False,sub_v6_qual_patch.csv,"CV=119,141；合并=118,602"
+E044,2026-12-02 15:26,等权平均（旧合格 + 新ratio te2，14 个）+ 20% raw 家族 ,见各自模型,102413,110759.0,110759.0,-293.0,True,sub_v8_mix20.csv,"CV=120,318；合并=118,649；raw 占比 20%"
+E045,2026-12-02 15:26,等权平均（旧合格 + 新ratio te2，14 个）+ 30% raw 家族 ,见各自模型,100165,108945.0,108945.0,-1814.0,True,sub_v8_mix30.csv,"CV=122,553；合并=120,501；raw 占比 30%"
+E046,2026-12-04 10:43,"7 ratio models (single CV<=112.5K) + 10% raw, land-area fix","final pipeline features + IS_ACRE_UNIT, LOT_SQFT, BLDG_TO_LOT fixed (notebook 07)",81754,104048.0,104048.0,-4897.0,True,sub_v9_cut7_raw10.csv,"holdout 81,754; CV 103,164; combined 101,227"
+E047,2026-12-04 10:43,"10 ratio models (single CV<=116.5K) + 10% raw, land-area fix","final pipeline features + IS_ACRE_UNIT, LOT_SQFT, BLDG_TO_LOT fixed (notebook 07)",82743,103568.0,103568.0,-480.0,True,sub_v9_cut10_raw10.csv,"holdout 82,743; CV 104,965; combined 102,958"

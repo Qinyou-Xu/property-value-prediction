@@ -1,0 +1,7 @@
+variable,group,rows,share_rows,mean_y,actual_over_pred,ci_lo,ci_hi,rmse,share_sq_err,flagged,material
+Lot size,1-5 acres,8666,0.0217,925324.7519,0.986,0.9776,0.9943,374958.0776,0.2973,True,True
+Condition rating,MANUALLY ENTER DEPRECIATION,1864,0.0047,894567.103,0.9813,0.9641,0.9984,366440.0437,0.0611,True,True
+Building class,25,661,0.0017,3345824.2511,0.9827,0.9699,0.9954,574812.0676,0.0533,True,True
+Amenity,SAUNA = yes,372,0.0009,1940291.9086,0.9658,0.9345,0.9971,679756.3252,0.0419,True,True
+Building class,8,2907,0.0073,606397.9876,0.9889,0.9842,0.9936,79552.9174,0.0045,True,True
+Building class,2,1803,0.0045,247087.8148,0.9889,0.9797,0.9981,49692.0644,0.0011,True,True

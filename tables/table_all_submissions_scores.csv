@@ -1,0 +1,16 @@
+order,submission,description,public_rmse,private_rmse,private_minus_public,selected_final,full_test_rmse,implied_public_share
+1,sub_E001_mean,mean baseline,666870.95,646454.68,-20416.27,False,656709.269,0.498
+2,sub_E002_sqft_linear,linear model on square feet,443112.2,437405.37,-5706.83,False,440258.843,0.498
+3,sub_lgbm_raw,"LightGBM, raw target",163173.42,156339.98,-6833.44,False,159782.228,0.498
+4,sub_raw_te,raw target + neighbourhood encoding,150499.71,149548.16,-951.55,False,150023.159,0.498
+5,sub_stack_nnls,stacking (NNLS weights),130452.92,106693.63,-23759.29,False,117508.333,0.43
+6,sub_mean_all,"equal average, 6 models",117110.58,109562.32,-7548.26,False,113387.123,0.498
+7,sub_v5b_mean10,"equal average, 10 models",111051.89,107838.97,-3212.92,False,109452.046,0.498
+8,sub_v5b_ens_patch,greedy ensemble + specialized model A,122801.72,103852.48,-18949.24,False,111054.58,0.36
+9,sub_v6_qual,"11 qualified members, equal weights",121661.81,106181.93,-15479.88,False,114159.613,0.498
+10,sub_v6_qual_patch,qualified members + specialized model,123034.8,104961.2,-18073.6,False,114326.589,0.498
+11,sub_v8_mix20,"v8 mix, 20% raw",110759.21,106003.52,-4755.69,False,108399.791,0.498
+12,sub_v8_mix30,"v8 mix, 30% raw",108945.06,107978.21,-966.85,False,108461.158,0.498
+13,sub_v9_cut7_raw10,"land-area fix, 7 ratio models + 10% raw",104048.38,97783.03,-6265.35,True,100954.232,0.498
+14,sub_v9_cut10_raw10,"land-area fix, 10 ratio models + 10% raw",103567.92,98953.3,-4614.62,True,101279.463,0.498
+15,sub_v10_mix_cut7_raw10,"50/50 mix with full-data refit, 7 models",105061.57,97431.63,-7629.94,False,101306.168,0.498

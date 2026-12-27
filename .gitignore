@@ -1,0 +1,31 @@
+# ---- Course data and cached outputs (large, and not ours to redistribute) ----
+*.csv.gz
+*.parquet
+*.npz
+data/
+data_all_unblinded.csv
+cache_*
+
+# ---- Competition submission files (predictions on the instructor's test set) ----
+sub_*.csv
+
+# ---- Colab / Jupyter ----
+.ipynb_checkpoints/
+outputs/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ---- OS and editor files ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- Secrets: never commit these ----
+.env
+*.key
+*token*

@@ -1,0 +1,20 @@
+model,family,cv_rmse,holdout_rmse,combined_rmse
+FINAL: 7 models + 10% raw,ensemble,103164.0,81754.0,101227.0
+FINAL: 10 models + 10% raw,ensemble,104965.0,82743.0,102958.0
+lgb_w2_l31_te2,ratio target,106455.0,83853.0,104416.0
+lgb_w2_l31,ratio target,107606.0,86230.0,105663.0
+ratio_w2_te,ratio target,108020.0,89413.0,106306.0
+ratio_w2,ratio target,110182.0,90910.0,108409.0
+xgb_w1_d5_te2,ratio target,112177.0,85052.0,109767.0
+xgb_w1_d5,ratio target,111940.0,90678.0,109999.0
+xgb_w1_d4,ratio target,112488.0,90528.0,110489.0
+xgb_w1_d6_slow_te2,ratio target,112977.0,87525.0,110696.0
+xgb_w1_d6,ratio target,114714.0,91527.0,112611.0
+xgb_w1_d6_slow,ratio target,116198.0,90248.0,113869.0
+xgb_w1_slow,ratio target,117228.0,92732.0,115013.0
+xgb_ratio_w1_te,ratio target,118072.0,90828.0,115637.0
+xgb_w1_d10,ratio target,120408.0,94591.0,118081.0
+xgb_ratio_w2_te_s2,ratio target,123303.0,93106.0,120624.0
+raw_te2,raw target,144888.0,103731.0,141313.0
+raw_te,raw target,146868.0,105681.0,143283.0
+raw (02),raw target,156527.0,124321.0,153610.0

@@ -1,0 +1,4 @@
+worst_share_of_rows,rows,share_of_total_squared_error
+0.001,400,0.7023
+0.01,4000,0.8803
+0.04,16000,0.9522
