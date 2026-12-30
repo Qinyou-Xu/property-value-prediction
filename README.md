@@ -4,7 +4,7 @@ Gradient-boosting ensemble for predicting assessed property values from building
 
 **Result:** 7th of 21 on the final leaderboard. The final submission reached a Kaggle private RMSE of **$97,783** and a full-test RMSE of **$100,954**.
 
-> TODO before publishing: confirm that the rank above is the private-leaderboard rank, and check your course policy on publishing competition code.
+
 
 ---
 
